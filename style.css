@@ -1,0 +1,351 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+ .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #111;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 70px;
+    padding: 0 5%;
+ }
+ .logo{
+    font-size: 30px;
+    color: color-mix(in srgb, #fff 50%, silver 40%);
+    animation: fadeIn 4s ease-in-out infinite;
+
+
+ }
+ @keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+ }
+ .menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+ }
+ .menu a{
+    color: #fff;
+    text-decoration: none;
+ }
+ .menu a:hover{
+    background: darkolivegreen;
+    border-radius: 20px;
+ }
+ .login{
+    color: #fff;
+    font-size: 20px;
+    background-color: color-mix(in srgb, #fff 50%, silver 45%);
+    border: gray solid;
+    box-shadow: 0,0,0,.1;
+    border-radius: 30%;
+    transition: 3s;
+    cursor: pointer;
+ }
+ .login:hover{
+    background-color: darkolivegreen;
+ }
+ .dark-mode{
+    cursor: pointer;
+ }
+ .hamburger{
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+ }
+ .hero{
+    background-image:url("images/OIP\ \(35\).jpg") ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+ }
+ .hero-content h2{
+    
+    font-size: 50px;
+    animation: floatUp 4s ease-in-out infinite;
+
+ }
+ @keyframes floatUp{
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+ }
+ .hero-content p{
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+ }
+ .hero-content button{
+    font-size: 20px;
+    padding: 15px 8px;
+    box-sizing: border-box;
+    border-radius: 40%;
+    box-shadow: 0,0,0,.5;
+    text-align: center;
+    margin-top: 30px;
+    margin-left: 50%;
+    font-weight: 600;
+    transition: 3s;
+ }
+.hero-content button:hover{
+    background-color: darkslategrey;
+    transform: t -4px;
+    box-shadow: 0 10px 25px rgba(37,99,235,.4);
+}
+.about{
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #f8f9fa;
+    border-radius: 15%;
+    
+}
+.about h2{
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+        
+}
+.about p{
+    max-width: 800px;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+}
+.info-about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    
+}
+.info{
+    color: #0077ff;
+    border: 2px solid #0077ff;
+    border-radius: 30px;
+    padding: 15px 25px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.info:hover{
+    transform: scale(1.05);
+    background-color: #0077ff;
+    color: #fff;
+    cursor: pointer;
+}
+.btn{
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background-color: #fff;
+    color: #111;
+    transition: 0.3s;
+    cursor: pointer;
+    font-size: 18px;
+}
+.btn:hover{
+    background: #0077ff;
+}
+.service{
+    padding: 100px 10%;
+    background: #fff;
+
+}
+.service h2{
+    text-align: center;
+    font-size: 40px;
+    color: #1e293b;
+    margin-bottom: 60px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.card{
+    background: #fff;
+    padding: 40px 30px;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+    transition: 0.4s;
+}
+.card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+}
+.contacts{
+    padding: 100px 10%;
+    background: #0f172a;
+}
+.contacts h2{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 50px;
+}
+.contacts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contacts input,
+.contacts textarea{
+    width: 100%;
+    max-width: 700px;
+    padding: 18px;
+    margin: 15px 0;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    background:#fff;
+    color: #111;
+    font-size: 16px;
+    transition: 0.4s;
+}
+.contacts input::placeholder,
+.contacts textarea::placeholder{
+    color: #94a3b8;
+}
+.contacts input::focus,
+.contacts textarea::placeholder{
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, .3)
+}
+.contacts textarea{
+    resize: none;
+}
+.send{
+    width: 220px;
+    padding: 16px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #0ea5e9;
+    color: #fff;
+    cursor: pointer;
+    transition: 4s;
+}
+.send:hover{
+    transform: translateY(-6px);
+    background-color: #0284c7;
+    box-shadow: 0,20px,40px rgba(19, 209, 61, 0.4);
+}
+@media(max-width:768px){
+    .navbar{
+        padding: 15px 20px;
+        position: fixed;
+    }
+    .logo{
+        font-size: 22px;
+    }
+    .login{
+        display: none;
+    }
+    .dark-mode{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color: #fff;
+    }
+    .menu{
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        background-color: #0f172a;
+        border-radius: 0 0 20px 20px;
+    }
+    .menu.show{
+        display: flex;
+    }
+    .menu li{
+        margin: 15px 0;
+    }
+    .hero{
+        height: 100vh;
+        padding: 20px;
+    }
+    .hero-content h2{
+        font-size: 25px;
+    }
+    .hero-content p{
+        font-size: 16px;
+    }
+    .hero-content botton{
+        width: 200px;
+    }
+    .about{
+        padding: 66px 20px;
+        text-align: center;
+    }
+    .about h2{
+        font-size: 35px;
+    }
+    .info-about{
+        margin-top: 30px;
+    }
+    .info{
+        margin: 15px 0;
+    }
+    .service h2{
+        font-size: 35px;
+    }
+    .cards{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .card{
+        padding: 30px;
+    }
+    .contacts{
+        padding: 60px 20px;
+    }
+    contact h2{
+        font-size: 35px;
+    }
+    .contacts input,
+    .contacts textarea{
+        width: 100%;
+    }
+    .send{
+        width: 100%;
+    }
+}
+
+
+
+

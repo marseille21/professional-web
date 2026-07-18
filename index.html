@@ -1,0 +1,93 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>company website</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <nav class="navbar">
+        <h1 class="logo">
+            Ultimate Technologies
+        </h1>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="login">Login</button>
+        <div class="hamburger">
+            &#9776;
+        </div>
+
+    </nav>
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Building Digital Solutions For Your Business</h2>
+            <p>We create modern websites and technology solutions for companies.</p>
+            <button>
+                Get Started
+            </button>
+        </div>
+    </section>
+    <section class="about">
+        <h2>About</h2>
+        <p>  Ultimate Technologies is a modern technology company
+        specializing in website development,
+        mobile applications,
+        cybersecurity,
+        cloud solutions,
+        and IT consulting.</p>
+        <div class="info-about">
+            <div class="info">
+                ✔ 10+ Years Experience
+            </div>
+            <div class="info">
+                ✔ 24/7 Customer Support
+            </div>
+            <div class="info">
+                    ✔ 500+ Projects Completed
+            </div>
+            <button class="btn">Learn More</button>
+        </div>
+    </section>
+    <section class="service">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern responsive websites.</p>
+            </div>
+            <div class="card">
+                <h3>Mobile App</h3>
+                <p>Android and iOS applications.</p>
+            </div>
+            <div class="card">
+                <h3>Cyber Security</h3>
+                <p>Protecting business information.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="contacts">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Input your Name">
+        <input type="email" placeholder="Enter your Email">
+        <textarea placeholder="Write your message..." rows="6px" ></textarea>
+        <button class="send">Send Message</button>
+
+    </section>
+
+ </body>
+ <script>
+    const hamburger = document.querySelector(".hamburger");
+    const menu = document.querySelector(".menu");
+    hamburger.addEventListener("click",function(){
+        menu.classList.toggle("show");
+    });
+ </script>
+ </html>
